@@ -453,3 +453,14 @@ violations {
 2025-12-15 21:32:27,865 INFO User harsha logged in successfully
 2025-12-15 21:33:46,536 INFO User rajesh registered as Recruiter
 2025-12-15 21:33:57,970 INFO User rajesh logged in successfully
+2025-12-15 23:24:50,694 INFO Connected to MongoDB successfully
+2025-12-15 23:24:50,701 INFO Database initialization completed
+2025-12-15 23:25:09,068 INFO User tharun logged in successfully
+2025-12-15 23:34:07,186 INFO User harsha logged in successfully
+2025-12-15 23:35:30,160 INFO User rajesh logged in successfully
+2025-12-16 13:16:31,158 INFO Connected to MongoDB successfully
+2025-12-16 13:16:31,334 INFO Database initialization completed
+2025-12-16 13:17:55,926 INFO User tharun logged in successfully
+2025-12-16 13:22:28,334 INFO User tharun logged in successfully
+2025-12-16 13:23:02,222 INFO User harsha logged in successfully
+2025-12-16 13:29:17,226 INFO User tharun logged in successfully
